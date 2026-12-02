@@ -22,6 +22,7 @@ nav:
           - KJV 1769 영문 성경: source-texts/kjv1769/index.md
           - 개역한글판 (1961): source-texts/krv1961/index.md
           - 마소라 본문 (WLC): source-texts/wlc/index.md
+          - 칠십인역 (브렌턴판): source-texts/lxx-brenton/index.md
           - Scrivener 1894 그리스어: source-texts/scrivener1894/index.md
       - KJV 참고 영상·자료: translation/references.md
   - 성경 해설:
@@ -93,6 +94,7 @@ plugins:
             개역한글판 (1961): Korean Revised Version (1961)
             KJV 참고 영상·자료: KJV Reference Videos & Resources
             KJV 1769 원문 자료: KJV 1769 Source Text
+            칠십인역 (브렌턴판): Septuagint (Brenton)
             Scrivener 1894 그리스어: Scrivener 1894 Greek
             개역한글 원문 자료: 1961 Korean Revised Version
             한국어 KJV 대조 링크: Korean KJV Comparison Sources

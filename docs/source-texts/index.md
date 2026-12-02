@@ -5,6 +5,7 @@
 - [KJV 1769 — 영문 성경 참고 본문](kjv1769/index.md)
 - [개역한글판(1961) — 한국어 참고 성경](krv1961/index.md)
 - [마소라 본문 (WLC) — 구약 히브리어·아람어](wlc/index.md)
+- [칠십인역 — 브렌턴판 그리스어 구약](lxx-brenton/index.md)
 - [Scrivener 1894 — 그리스어 신약성경](scrivener1894/index.md)
 
 ## 한국어 KJV 번역본 참고 링크

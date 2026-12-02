@@ -1,0 +1,314 @@
+[
+  {
+    "id": "GEN",
+    "ko": "창세기",
+    "en": "Genesis",
+    "slug": "genesis"
+  },
+  {
+    "id": "EXO",
+    "ko": "출애굽기",
+    "en": "Exodus",
+    "slug": "exodus"
+  },
+  {
+    "id": "LEV",
+    "ko": "레위기",
+    "en": "Leviticus",
+    "slug": "leviticus"
+  },
+  {
+    "id": "NUM",
+    "ko": "민수기",
+    "en": "Numbers",
+    "slug": "numbers"
+  },
+  {
+    "id": "DEU",
+    "ko": "신명기",
+    "en": "Deuteronomy",
+    "slug": "deuteronomy"
+  },
+  {
+    "id": "JOS",
+    "ko": "여호수아",
+    "en": "Joshua",
+    "slug": "joshua"
+  },
+  {
+    "id": "JDG",
+    "ko": "사사기",
+    "en": "Judges",
+    "slug": "judges"
+  },
+  {
+    "id": "RUT",
+    "ko": "룻기",
+    "en": "Ruth",
+    "slug": "ruth"
+  },
+  {
+    "id": "1SA",
+    "ko": "왕국기 1권 (사무엘상)",
+    "en": "1 Kingdoms (1 Samuel)",
+    "slug": "1-samuel"
+  },
+  {
+    "id": "2SA",
+    "ko": "왕국기 2권 (사무엘하)",
+    "en": "2 Kingdoms (2 Samuel)",
+    "slug": "2-samuel"
+  },
+  {
+    "id": "1KI",
+    "ko": "왕국기 3권 (열왕기상)",
+    "en": "3 Kingdoms (1 Kings)",
+    "slug": "1-kings"
+  },
+  {
+    "id": "2KI",
+    "ko": "왕국기 4권 (열왕기하)",
+    "en": "4 Kingdoms (2 Kings)",
+    "slug": "2-kings"
+  },
+  {
+    "id": "1CH",
+    "ko": "역대상",
+    "en": "1 Chronicles",
+    "slug": "1-chronicles"
+  },
+  {
+    "id": "2CH",
+    "ko": "역대하",
+    "en": "2 Chronicles",
+    "slug": "2-chronicles"
+  },
+  {
+    "id": "EZR",
+    "ko": "에스라–느헤미야",
+    "en": "Ezra–Nehemiah",
+    "slug": "ezra-nehemiah"
+  },
+  {
+    "id": "JOB",
+    "ko": "욥기",
+    "en": "Job",
+    "slug": "job"
+  },
+  {
+    "id": "PSA",
+    "ko": "시편",
+    "en": "Psalms",
+    "slug": "psalms"
+  },
+  {
+    "id": "PRO",
+    "ko": "잠언",
+    "en": "Proverbs",
+    "slug": "proverbs"
+  },
+  {
+    "id": "ECC",
+    "ko": "전도서",
+    "en": "Ecclesiastes",
+    "slug": "ecclesiastes"
+  },
+  {
+    "id": "SNG",
+    "ko": "아가",
+    "en": "Song of Songs",
+    "slug": "song-of-songs"
+  },
+  {
+    "id": "ISA",
+    "ko": "이사야",
+    "en": "Isaiah",
+    "slug": "isaiah"
+  },
+  {
+    "id": "JER",
+    "ko": "예레미야",
+    "en": "Jeremiah",
+    "slug": "jeremiah"
+  },
+  {
+    "id": "LAM",
+    "ko": "예레미야애가",
+    "en": "Lamentations",
+    "slug": "lamentations"
+  },
+  {
+    "id": "EZK",
+    "ko": "에스겔",
+    "en": "Ezekiel",
+    "slug": "ezekiel"
+  },
+  {
+    "id": "HOS",
+    "ko": "호세아",
+    "en": "Hosea",
+    "slug": "hosea"
+  },
+  {
+    "id": "JOL",
+    "ko": "요엘",
+    "en": "Joel",
+    "slug": "joel"
+  },
+  {
+    "id": "AMO",
+    "ko": "아모스",
+    "en": "Amos",
+    "slug": "amos"
+  },
+  {
+    "id": "OBA",
+    "ko": "오바댜",
+    "en": "Obadiah",
+    "slug": "obadiah"
+  },
+  {
+    "id": "JON",
+    "ko": "요나",
+    "en": "Jonah",
+    "slug": "jonah"
+  },
+  {
+    "id": "MIC",
+    "ko": "미가",
+    "en": "Micah",
+    "slug": "micah"
+  },
+  {
+    "id": "NAM",
+    "ko": "나훔",
+    "en": "Nahum",
+    "slug": "nahum"
+  },
+  {
+    "id": "HAB",
+    "ko": "하박국",
+    "en": "Habakkuk",
+    "slug": "habakkuk"
+  },
+  {
+    "id": "ZEP",
+    "ko": "스바냐",
+    "en": "Zephaniah",
+    "slug": "zephaniah"
+  },
+  {
+    "id": "HAG",
+    "ko": "학개",
+    "en": "Haggai",
+    "slug": "haggai"
+  },
+  {
+    "id": "ZEC",
+    "ko": "스가랴",
+    "en": "Zechariah",
+    "slug": "zechariah"
+  },
+  {
+    "id": "MAL",
+    "ko": "말라기",
+    "en": "Malachi",
+    "slug": "malachi"
+  },
+  {
+    "id": "TOB",
+    "ko": "토빗기",
+    "en": "Tobit",
+    "slug": "tobit"
+  },
+  {
+    "id": "JDT",
+    "ko": "유딧기",
+    "en": "Judith",
+    "slug": "judith"
+  },
+  {
+    "id": "ESG",
+    "ko": "에스더 (그리스어판)",
+    "en": "Esther (Greek)",
+    "slug": "esther-greek"
+  },
+  {
+    "id": "WIS",
+    "ko": "솔로몬의 지혜서",
+    "en": "Wisdom of Solomon",
+    "slug": "wisdom-of-solomon"
+  },
+  {
+    "id": "SIR",
+    "ko": "집회서 (시라의 지혜)",
+    "en": "Sirach (Wisdom of Sirach)",
+    "slug": "sirach"
+  },
+  {
+    "id": "BAR",
+    "ko": "바룩서",
+    "en": "Baruch",
+    "slug": "baruch"
+  },
+  {
+    "id": "LJE",
+    "ko": "예레미야의 편지",
+    "en": "Letter of Jeremiah",
+    "slug": "letter-of-jeremiah"
+  },
+  {
+    "id": "SUS",
+    "ko": "수산나",
+    "en": "Susanna",
+    "slug": "susanna"
+  },
+  {
+    "id": "BEL",
+    "ko": "벨과 용",
+    "en": "Bel and the Dragon",
+    "slug": "bel-and-the-dragon"
+  },
+  {
+    "id": "1MA",
+    "ko": "마카베오기 1권",
+    "en": "1 Maccabees",
+    "slug": "1-maccabees"
+  },
+  {
+    "id": "2MA",
+    "ko": "마카베오기 2권",
+    "en": "2 Maccabees",
+    "slug": "2-maccabees"
+  },
+  {
+    "id": "1ES",
+    "ko": "에스드라 1서",
+    "en": "1 Esdras",
+    "slug": "1-esdras"
+  },
+  {
+    "id": "MAN",
+    "ko": "므낫세의 기도",
+    "en": "Prayer of Manasseh",
+    "slug": "prayer-of-manasseh"
+  },
+  {
+    "id": "3MA",
+    "ko": "마카베오기 3권",
+    "en": "3 Maccabees",
+    "slug": "3-maccabees"
+  },
+  {
+    "id": "4MA",
+    "ko": "마카베오기 4권",
+    "en": "4 Maccabees",
+    "slug": "4-maccabees"
+  },
+  {
+    "id": "DAG",
+    "ko": "다니엘 (그리스어판)",
+    "en": "Daniel (Greek)",
+    "slug": "daniel-greek"
+  }
+]

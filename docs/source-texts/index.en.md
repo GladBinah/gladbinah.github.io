@@ -5,6 +5,7 @@ These reference editions support the translation work of Together Before Scriptu
 - [KJV 1769 — English reference text](kjv1769/index.md)
 - [Korean Revised Version (1961)](krv1961/index.md)
 - [Masoretic Text (WLC) — Hebrew and Biblical Aramaic](wlc/index.md)
+- [Septuagint — Brenton’s Greek Old Testament](lxx-brenton/index.md)
 - [Scrivener 1894 — Greek New Testament](scrivener1894/index.md)
 
 ## Korean KJV translation references
