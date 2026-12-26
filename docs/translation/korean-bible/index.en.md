@@ -1,13 +1,19 @@
 # KJV Korean Bible
 
-This section introduces our independent Korean Bible translation, organized by testament. Biblical texts and significant translation decisions will be published passage by passage after review and approval.
+This section lists the books and passages approved for publication, together with their translation records.
 
 - [Old Testament](../old-testament/index.md)
 - [New Testament](../new-testament/index.md)
 
 ## Current Status
 
-The current published edition is [Genesis 1:1–2:25 (Korean 0.2.2 / English 0.2.0)](../old-testament/genesis.md). It includes the independent Korean translation, English KJV Reading Edition, original-language study resources, and Translation Notes. New sections will be added after review and approval. No New Testament passages have yet been published.
+The current published edition is [Genesis 1:1–2:25 (Korean 0.2.2 / English 0.2.0)](../old-testament/genesis.md). It includes the independent Korean translation, English KJV Reading Edition, original-language study resources, and Translation Notes. No New Testament text has been published.
+
+### Reading the edition number
+
+Genesis 0.2.2 is an earlier partial edition. For each complete Korean book, **0.9.0** marks the committee edition and **1.0.0** indicates that the human editor has personally reviewed every verse and confirmed the entire book. Each release requires separate approval.
+
+[Committee roles](../principles.md#committee) · [Editions](../principles.md#versions) · [Reading Translation Notes](../principles.md#notes)
 
 The Korean-language view presents the independent Korean translation and the English-language view presents the separately reviewed KJV Reading Edition.
 

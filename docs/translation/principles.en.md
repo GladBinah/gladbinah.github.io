@@ -1,12 +1,16 @@
-# Translation Principles — Working Draft
+# Translation Principles
 
-These principles cover both Old and New Testament translation and remain provisional; they may be revised as better evidence or working methods emerge.
+What happens when two translators agree on a verb but disagree on a title? Our Korean translation treats those as separate questions. This guide explains who proposes a reading, who chooses the wording and when the human editor has reviewed every verse.
+
+[0.9.0 and 1.0.0](#versions){ .md-button .md-button--primary }
+[The committee](#committee){ .md-button }
+[How to read a note](#notes){ .md-button }
 
 ## 1. Base text and reference materials
 
 - **Old Testament textual basis:** The [standard KJV 1769 English text](../source-texts/kjv1769/index.md) and the Hebrew Masoretic Text (MT) tradition underlying its translation together serve as our primary translation standards. The [Westminster Leningrad Codex (WLC)](../source-texts/wlc/index.md) is our digital Hebrew reference, not an assertion that it is identical to a particular printed Hebrew edition used by the KJV translators. Where the KJV rendering materially conflicts with the meaning of the Masoretic Hebrew, the Hebrew takes priority. Where the Septuagint (LXX) or Dead Sea Scrolls (DSS) provide more persuasive textual evidence for a different reading, its adoption is also considered, with alternatives and reasons documented.
 - **New Testament textual basis:** The standard KJV 1769 English text and its underlying Greek textual tradition together serve as our primary translation standards. We examine the Textus Receptus (TR) principally consulted by the KJV translators and the related Byzantine textual tradition. [Scrivener 1894 TR](../source-texts/scrivener1894/index.md) serves as a later reconstruction of the Greek readings underlying the KJV, not an edition used directly by the original translators. We distinguish the first 1611 printing from the standard-spelling 1769 tradition used in practice. Where the KJV rendering materially conflicts with the meaning of the Greek text, the Greek takes priority. Other textual traditions, including Alexandrian witnesses, are not excluded. Where variants materially affect meaning, we examine the evidence for each reading and its implications for the passage and the broader message of Scripture.
-- **Korean comparisons:** Standard King James Bible (Korean), the Korean King James Bible published by Bible Believers of Korea, and the Korean King James Authorized Version (흠정역) are consulted **only after the independent draft**. After the structural decision, compare the entire section on the publishers’ official sites and document materially significant differences, actual coverage, and sources.
+- **Korean comparisons.** After independent drafting and structural review, compare the whole passage with 표준킹제임스성경, 말씀보존학회 한글킹제임스성경, 킹제임스 흠정역 마제스티 and 개역개정. Record the editions, sources and extent actually checked. Older notes retain their original comparison scope.
 - **Korean style:** The dignified, traditional register of the 1961 Korean Revised Version (개역한글) is consulted **only after** an independent draft is prepared. The 1961 text is not read before drafting and is never used to decide underlying textual readings. [Book-by-book style reference](../source-texts/krv1961/index.md)
 - **Greek consultation:** The Textus Receptus, particularly Stephanus 1550 as presented in Blue Letter Bible, is consulted where meaningful questions arise.
 
@@ -28,7 +32,7 @@ This case illustrates why the Masoretic Text may take precedence in order to pre
 
 ## 2. Translation and presentation
 
-- For both testaments, begin with the KJV English text, proposed paragraph and quotation boundaries, a provisional section title, and an independent preliminary Korean rendering prepared before consulting other Korean translations. At this stage, decide only the structure and section title. Afterward, examine the substantive translation against the KJV 1769 together with the Masoretic textual tradition for the Old Testament and the KJV 1769 together with its underlying Greek textual tradition for the New Testament, comparing the entire section with all three Korean KJV editions. Consult the 1961 Korean Revised Version only afterward for style.
+- Start with the structure of the KJV passage and the original-language texts. Agree on the scope of the section, its provisional title, paragraphs and quotations. Prepare the five independent Korean translations before consulting Korean comparison editions. Use the 1961 Korean Revised Version only for style at the subsequent review stage.
 - Preserve the KJV's dignified tone while remaining intelligible to Korean readers.
 - **Preserving grammatical number and meaning:** When nouns in the biblical source are morphologically singular or plural, **we generally express the distinction in Korean with attention to its contextual function and meaning**. Reproducing form must not displace a defensible KJV choice or introduce unwarranted implications in Korean. This is especially important when number affects referent counts, scope, collectivity, or contrast. We may use plural markers or other expressions such as “several,” “each,” or “all,” while avoiding implications not supported by the source. Hebrew nouns such as **מַיִם (water)** and **שָׁמַיִם (heaven/sky)** have morphologically plural forms but need not denote separate, countable entities. Where the KJV and the source differ in apparent number, or natural Korean would conceal a material distinction, we examine the original language and context and document the translation decision in Translation Notes.
 - **Clarifying potentially ambiguous Korean homonyms:** Where a Korean rendering could be materially misread because of homonyms, brief **KJV English glosses are preferred** in parentheses even in the ordinary reading text, with Hanja as an alternative when clearer. Choose the clearest minimal annotation case by case, without introducing a meaning absent from the source text.
@@ -40,20 +44,71 @@ This case illustrates why the Masoretic Text may take precedence in order to pre
 
 Parentheses are an editorial convention for preserving linguistic features that Korean alone cannot adequately convey or for helping readers understand the text accurately. Where needed, they may contain the English spelling of a proper name at its first occurrence in a book, a KJV English equivalent, the Hebrew, Aramaic or Greek source form, romanization, or Hanja to disambiguate homonyms, clarify wordplay or make relationships between words perceptible. Such added material is editorial supplementation rather than Scripture itself and must not be used to insert theological interpretation or commentary into the translation. Distinguish parentheses already present in the KJV from editorial parentheses added in Korean. Genesis 2:23 illustrates this convention with 여자(Woman, אִשָּׁה, ishah) and 남자(Man, אִישׁ, ish), preserving both the original wordplay and KJV capitalization.
 
-Boldface visually distinguishes expressions that the original or the KJV meaningfully differentiates. In particular, where KJV LORD represents the Hebrew divine name יהוה, the Korean **주** appears in bold. Do not add boldface merely because the translator regards a passage as important or wishes to emphasize a theological point. Any new use of boldface requires an explicit, consistently applied purpose and convention. Bold chapter and verse numbers and headings are structural editorial markers, not emphasis within the biblical text.
+Boldface visually distinguishes expressions that the original or the KJV meaningfully differentiates. In particular, where KJV LORD represents the Hebrew divine name יהוה, the Korean **주** appears in bold. Do not add boldface merely because the translator regards a passage as important or wishes to emphasize a theological point. Any new use of boldface requires an explicit, consistently applied purpose and convention. Bold chapter and verse numbers and headings are structural editorial markers, not emphasis within the biblical text. Where KJV GOD corresponds directly to יהוה in a compound title, the corresponding Korean **하나님** carries the mark. We do not automatically apply this convention to Greek κύριος in a New Testament quotation. We identify significant explanatory additions in the notes.
 
-## 3. Review and versioning
+## 3. Who reads each passage?
 
-- Each reading unit follows five stages: **(1) present the KJV reading edition, preliminary Korean draft, and provisional title; decide paragraphing, quotation boundaries, and title → (2) AI-led examination of the original text and complete comparison with the three Korean KJV editions, followed by a revised consolidated draft → (3) review all material translation issues together, with alternatives, evidence, recommendations, and editorial decisions → (4) AI-led integration, documentation, original-language learning resources, and final proofreading → (5) separate authorization for publication and release.** The initial structural review does not approve translation wording. Detailed comparison and revision take place after the structural decision and before the first wording review. Settled decisions are not repeatedly submitted for approval unless new material evidence warrants reconsideration.
-- Each biblical book has its own text and version record; English KJV editing and Korean translation maintain separate revision histories.
-- **Per-book versioning (`a.b.c`):** `a` starts at **0** and becomes **1** when the entire biblical book has been translated for the first time. `b` starts at **0** and increases by one for every newly added semantic reading section, counting cumulative sections without resetting when `a` changes to 1. `c` increases by one for a **new publication that revises existing translated text without adding a new section**. Adding a section increments `b` and resets `c` to 0. Edits to drafts **before publication** do not change `c`; they are tracked in Git history and Translation Notes. The initial completed-book version is `1.N.0`, where `N` is the total number of sections. Examples: first section `0.1.0`; second section `0.2.0`; a published correction without a new section `0.2.1`; completed book `1.N.0`. Version numbers track coverage and published revisions, **not approval or publication status**.
-- **All materially significant translation differences must be documented and discussed before a decision is finalized.** When the three Korean KJV editions differ from one another or from our independent draft beyond matters of style, Translation Notes records the passage, each edition's choice in summary, alternative renderings, original-language evidence, and a recommendation. The AI presents all material issues together with evidence and recommendations. Clear editorial decisions, including batch acceptance, are incorporated without repeated approval unless a substantive objection remains. Unresolved choices remain explicitly identified; an AI recommendation alone is not approval. Record the official passages actually consulted and any limitations in coverage. Agreement among the editions does not override contrary evidence from the source text.
-- When a translation choice is approved after discussion, Translation Notes records **the adopted wording, a concise rationale, relevant alternatives, and the decision date**. Agreement on an interpretive direction does not by itself approve the exact final wording. Later revisions to an already translated section retain the prior and revised readings, reasons, applicable version, and the exact publication commit reference. Changes to unpublished drafts are tracked in Git without increasing `c`.
-- Constructive objections are documented, including consequential arguments that are ultimately not adopted.
-- When publishing or revising a translation, keep the scripture catalog synchronized with the published dataset. Identify changed verses, paragraph boundaries and translation decisions and compare them with the quotation and interpretive dependencies of relevant commentaries. Flag only affected commentary for review; do not automatically replace quotations or change arguments. Translation and commentary retain independent approvals and versions. See the [content linking specification](https://github.com/GladBinah/gladbinah.github.io/blob/main/project/CONTENT_LINKING.md).
-- Previously published versions remain traceable through GitHub history.
+### Five independent readings { #committee }
 
-## 4. Publication
+Hilkiah, Stephen, Miriam, Silas and Ruth are **AI roles** with distinct editorial priorities. Each translates the entire passage into Korean and records a reason for each verse before seeing anyone else's draft. They may share an underlying model and repeat the same mistake. Independence describes how we separate the first drafts. The strength of a reading depends on evidence from the text and context, regardless of how many roles agree.
+
+| Translator | What guides the reading |
+| --- | --- |
+| **Hilkiah** · Grammar and reference | In the Old Testament, checks forms, number, person, articles and objects in the Masoretic text. In the New Testament, examines Old Testament quotations and Semitic background in light of the Greek wording. Distinguishes grammatical requirements from contextual inferences. |
+| **Stephen** · Greek texts | Reads the Septuagint on its own terms and distinguishes a translator’s interpretation from evidence of a different underlying text. In the New Testament, examines Greek aspect, prepositions, articles and the scope of modifiers. |
+| **Miriam** · Korean syntax and repetition | Tests how particles and modifiers affect who does what. Checks whether smoothing a sentence would obscure deliberate repetition or contrast. |
+| **Silas** · KJV syntax and context | Traces subjects, objects, tense and emphasis across verse boundaries. First explains the KJV reading, then identifies any reason in the original language or wider context to depart from it. |
+| **Ruth** · Narrative and reading aloud | Asks whether a listener can follow speakers, addressees and events on first hearing. Tries a pause or different phrasing before recommending a change. Predictions about listening remain hypotheses until tested with readers. |
+
+**Ezra**, the editor, separates issues that turn on different evidence and links recurring questions across verses. When further checks are needed, **Apollos** looks for the strongest original-language counterexample to a leading reading and **Joel** verifies editions, references and quotations. These are also AI roles. We identify which contributions are available and flag gaps in the evidence.
+
+### How Joseph selects the wording { #decision }
+
+The five translators retain their respective priorities. **Joseph** is the AI role entrusted with preparing the committee text on behalf of the project editor. Joseph considers four questions in order.
+
+1. **Meaning.** Which distinctions in the original grammar and vocabulary affect what the passage says?
+2. **Korean readers.** Will they hear the same nuance? Where an implicit relationship is clear from context, can a few more Korean words make it intelligible, and what warrants that addition?
+3. **Context.** Do the speakers, references, repetitions and sequence of events remain coherent across the paragraph? What justifies a different rendering of the same expression elsewhere in the book?
+4. **Clues for the reader.** Can we avoid a misunderstanding introduced by Korean while leaving open the other reasonable readings permitted by the source?
+
+A verb and a title in the same verse may call for separate decisions. Joseph may take the verb from one proposal, the title from another and adjust the word order or particles directly. Interdependent choices, such as a subject and its predicate, are tested together. The record credits each adopted expression, identifies direct edits and explains the decisive evidence and the merit lost by passing over the strongest alternative. The result is then read as a complete sentence.
+
+## 4. From first draft to confirmation { #process }
+
+1. **Set the scope.** Map book, edition and verse references, noting differences in numbering. Review paragraph breaks, speech boundaries and proposed headings against the KJV. A structural decision leaves the wording open.
+2. **Translate independently.** Each translator supplies a full translation and rationale for every verse without access to the other proposals, Joseph’s choices or existing Korean versions. Partial critiques are counted separately.
+3. **Compare by issue.** Ezra compares the independent drafts verse by verse with the original-language texts, the KJV and Korean comparison editions. Differences in agency, timing, vocabulary and textual readings are considered separately. Even a unanimous reading can warrant another look.
+4. **Prepare the committee text.** Joseph records the choices and alternatives. The team checks continuity across paragraphs and the book, omissions, duplicates, recurring names, study materials and links to the record. The first complete committee edition follows these checks.
+5. **Review every verse personally.** The human project editor reads each passage in context, considers the alternatives and evidence, makes any necessary corrections and confirms the whole book. A previously settled choice changes only when specific evidence outweighs the earlier rationale. If that rationale cannot be verified, the existing wording stands and objections are recorded.
+
+### Editions and release approval { #versions }
+
+| Korean edition | Review completed | What readers should know |
+| --- | --- | --- |
+| **0.9.0 · Complete committee edition** | Five independent translations, textual comparisons, decisions by issue and review of the complete book. | Personal confirmation of every verse is still pending. Partial confirmation leaves the book at this stage. |
+| **1.0.0 · Editor-confirmed edition** | The human project editor has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
+
+**Release is a separate decision.** Both editions require the editor’s express approval for that book and edition before publication. Reissuing a revised text at the same stage increments the last number. For example, 0.9.1 revises the committee edition and 1.0.1 revises the confirmed edition. Edits before release remain in the working history. If previously confirmed wording changes, the affected verse returns for review.
+
+The new system applies to **each Korean book separately**, covering the 39 Old Testament and 27 New Testament books. [Genesis 0.2.2](old-testament/genesis.md) retains its earlier section-based number and covers 1:1–2:25. Its decisions still stand for that passage. They do not establish the status of the entire book. The English KJV Reading Edition keeps its separate section-based numbering and revision history. English Genesis 0.2.0, the Korean text and the commentary each have their own review history.
+
+## 5. Reading the notes and the review desk { #notes }
+
+First check the **edition and passage covered**. Select **Translation Notes** and search by reference or Korean expression. [The record for “the man” and “Adam” in Genesis 2:19–20](old-testament/genesis.md#GEN-S02-T07) shows how earlier readings and the current choice relate. This record predates the committee workflow. The older alternative labels do not stand for today’s AI roles.
+
+| Review desk label | How to read it |
+| --- | --- |
+| **쟁점·판정 / 번역 노트** · Issues and notes | A verse may contain several questions. Look for the evidence behind each change and any objections to wording that was kept. |
+| **위원 의견 / 위원 5인** · Proposals | The base draft (바탕안) is the starting point for comparison. A credit for an adopted expression (표현 채택) covers that phrase alone. |
+| **원문·역본** · Texts and editions | Compare the source wording and verse alignment with the readings of other Korean versions. Agreement provides context for evaluating the evidence. |
+| **구판 / 바뀐 절** · Previous edition and changes | Compare the original decision with the revised wording. Highlighting in a comparison marks changes. Bold divine names in the reading text indicate the underlying Hebrew name. |
+| **내 검토** · Personal review | The editor records confirmation, corrections and items to revisit. Private notes stay separate from the public explanation. |
+
+Public notes summarize the positions and their evidence, including minority readings, the choice and its cost, who made it and the applicable edition. Private annotations, unreleased drafts and full texts of other Korean translations stay outside the public record. A revision to a published passage records both wordings, the new evidence, the decision date, the edition and the publication history.
+
+When [suggesting a revision](../policies/contributing.md), please give the reference, edition, wording, proposed alternative and evidence. We retain substantial objections even when the text stands. We review commentary separately where an argument depends on a changed passage, following the [content linking policy](https://github.com/GladBinah/gladbinah.github.io/blob/main/project/CONTENT_LINKING.md).
+
+## 6. Publication
 
 The license for published independent Korean biblical translation texts is **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. Scope, attribution, and necessary third-party contribution permissions will be specified with each release. The separate English KJV Reading Edition is not claimed as an exclusive editorial copyright. Existing Korean translations retain their respective rights.
 

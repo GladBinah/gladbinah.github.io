@@ -33,15 +33,12 @@ Work on each testament will proceed gradually, with important textual questions 
 
 ## Process
 
-1. Use the KJV English reading text and an independent preliminary Korean rendering to settle the section title, paragraphing, and quotation boundaries.
-2. After settling the structure, the AI examines the original languages and all three Korean KJV editions throughout the section, prepares a consolidated revised draft, and identifies the material translation issues.
-3. Review the alternatives and their evidence together; discuss only the remaining substantive objections after editorial decisions.
-4. The AI integrates the decisions, prepares Translation Notes and original-language resources, and performs final proofreading.
-5. Publish only after separate authorization, preserving book-specific versions and the record of translation decisions and revisions.
+Five AI translators each prepare an independent Korean rendering. Ezra, the AI editor, groups differences by issue. Joseph weighs the source meaning, Korean nuance, context and the clues available to readers. A sentence may draw on several proposals. We record the reasons for each decision and the strongest alternative.
 
-AI supports initial drafting and research comparisons; final decisions require human review. Neither perfection nor infallibility is claimed.
+**0.9.0** marks a complete committee translation of one book. **1.0.0** follows the human project editor’s personal review of every verse and confirmation of the book. The editor authorizes publication separately for each edition. Earlier partial editions retain their original numbers. Review does not guarantee an error-free text.
 
 [Translation Principles](principles.md){ .md-button .md-button--primary }
+[Reading the notes](principles.md#notes){ .md-button }
 
 ## Source text references
 

@@ -10,7 +10,7 @@ nav:
   - 홈: index.md
   - 성경 번역:
       - 프로젝트 안내: translation/index.md
-      - 번역 원칙: translation/principles.md
+      - 번역 준칙: translation/principles.md
       - KJV 한글성경:
           - translation/korean-bible/index.md
           - 구약성경:
@@ -82,7 +82,7 @@ plugins:
             홈: Home
             성경 번역: Bible Translation
             프로젝트 안내: Project Overview
-            번역 원칙: Translation Principles
+            번역 준칙: Translation Principles
             KJV 참고 자료: KJV Resources
             KJV 한글성경: KJV Korean Bible
             "KJV 한글성경: 구약": "KJV Korean Bible: Old Testament"
