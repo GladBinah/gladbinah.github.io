@@ -7,7 +7,7 @@ Seven AI roles contribute to the translation and review of each Korean book. The
 <ol class="gb-translation-path" role="list">
   <li>
     <div><strong>Translation committee</strong><span>5 AI translators</span></div>
-    <p>Hilkiah, Stephen, Miriam, Silas and Ruth each translate every verse of the book without seeing one another’s drafts. Each verse has five proposals, each with its own rationale.</p>
+    <p>Hilkiah, Stephen, Miriam, Silas and Ruth bring different specialties to the same passage. Each translates every verse of the book and records the reasons before seeing anyone else’s draft.</p>
   </li>
   <li>
     <div><strong>Ezra</strong><span>1 AI editor</span></div>
@@ -23,12 +23,12 @@ Seven AI roles contribute to the translation and review of each Korean book. The
   </li>
 </ol>
 
-**Why separate these roles?** When everyone starts with the same draft, a reading missed by the first translator can escape everyone’s attention. That is why the five translators work independently. Ezra records the differences before Joseph chooses the wording. Even if only one translator raised an objection, I can weigh that evidence against Joseph’s choice during my final review.
+**Why a translation committee?** I drew inspiration from [the collaborative work behind the King James Bible](#kjv-committee), published in 1611. I gave the five AI translators different specialties so that one might notice a clue another missed. Ezra records the differences before Joseph selects the wording. That lets me examine the evidence even when only one translator raised a question.
 
 **Review continues after 1.0.0.** While reading Scripture, writing commentary or considering a reader’s suggestion, I may revisit a particular verse. When stronger evidence warrants a change, I record the previous wording and the reason for the revision. The first revised edition is **1.0.1**. I approve publication separately for each book and edition.
 
 [0.9.0 and 1.0.0](#versions){ .md-button .md-button--primary }
-[The committee](#committee){ .md-button }
+[Translators’ specialties](#committee){ .md-button }
 [How to read a note](#notes){ .md-button }
 
 ## 1. Base text and reference materials
@@ -73,11 +73,19 @@ Boldface visually distinguishes expressions that the original or the KJV meaning
 
 ## 3. Who reads each passage?
 
-### Five independent readings { #committee }
+### What inspired the committee? { #kjv-committee }
 
-The five translators ask different questions of the same verse. For example, keeping the pronoun “he” may preserve a clue in the source while leading a listener to think of the wrong person in Korean. Each translator explains which clues guided the reading. Because the five roles may share an underlying AI model, they can repeat the same mistake. Even a unanimous reading needs support from the text and context.
+The KJV translators [worked in six companies, each responsible for a different part of the Bible](https://rsc.byu.edu/king-james-bible-restoration/coming-forth-king-james-bible). [Rules 8–10 of their instructions](https://assets.cambridge.org/97805217/71009/excerpt/9780521771009_excerpt.pdf#page=7) called for members of a company to translate or revise the same chapters individually, then meet to agree on a text. They were to circulate each completed book to the other companies. A company questioning a reading would send the passage and its reasons back to the original translators. Representatives of the companies would meet to resolve outstanding differences. The surviving evidence leaves some uncertainty about how closely they followed this procedure for every book.
 
-| Translator | What guides the reading |
+What I drew from that design was the sequence of **individual work followed by a review of disagreements and the evidence behind them**. In this project all five translators work through the same book in full. Their specialties determine which questions each examines most closely. For the Korean translation, I assigned Ezra to compare the proposals and Joseph to bring them together into a text. I review and confirm each book myself.
+
+### The five translators and their specialties { #committee }
+
+Consider whether to keep the pronoun “he” or name the person in Korean. Hilkiah asks whom the source grammar allows the pronoun to refer to. Stephen checks how the Greek text identifies the person. Silas traces the subject across verses in the KJV. Miriam examines which person the Korean syntax points to. Ruth asks whether listeners could tell who acted on hearing the paragraph once.
+
+These names identify specialized roles assigned to AI. The five translators may share an underlying model and repeat the same error. Even when all five agree, we check their choice against the source text and its context.
+
+| Translator and specialty | What guides the reading |
 | --- | --- |
 | **Hilkiah** · Grammar and reference | In the Old Testament, checks forms, number, person, articles and objects in the Masoretic text. In the New Testament, examines Old Testament quotations and Semitic background in light of the Greek wording. Distinguishes grammatical requirements from contextual inferences. |
 | **Stephen** · Greek texts | Reads the Septuagint on its own terms and distinguishes a translator’s interpretation from evidence of a different underlying text. In the New Testament, examines Greek aspect, prepositions, articles and the scope of modifiers. |
