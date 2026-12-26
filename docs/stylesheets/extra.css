@@ -31,3 +31,72 @@
   unicode-bidi: isolate;
   line-height: 1.85;
 }
+
+/* One book's path from independent drafts to the director's review. */
+.md-typeset ol.gb-translation-path {
+  --route-accent: #e5cba0;
+  --route-line: color-mix(in srgb, var(--route-accent) 42%, transparent);
+  margin: .7em 0;
+  list-style: none;
+  padding: 0;
+  margin-inline-start: 0;
+}
+.md-typeset ol.gb-translation-path > li {
+  display: grid;
+  position: relative;
+  grid-template-columns: 10.8em minmax(0, 1fr);
+  margin: 0;
+  padding: .65em 0 .65em 1.65em;
+  gap: 0 .9em;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.md-typeset ol.gb-translation-path > li::before {
+  content: "";
+  position: absolute;
+  top: 1.17em;
+  left: .38em;
+  width: .65em;
+  height: .65em;
+  border: 2px solid var(--route-accent);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.md-typeset ol.gb-translation-path > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block: 1.82em -1.17em;
+  left: .705em;
+  border-left: 1px solid var(--route-line);
+}
+.md-typeset ol.gb-translation-path > li:last-child::before {
+  background: var(--route-accent);
+  outline: 3px solid var(--route-line);
+}
+.md-typeset ol.gb-translation-path > li > div > strong {
+  display: block;
+  font-size: 1.04em;
+}
+.md-typeset ol.gb-translation-path > li > div > span {
+  display: block;
+  color: var(--route-accent);
+  font-size: .88em;
+}
+.md-typeset ol.gb-translation-path > li > p { margin: 0; }
+.md-typeset .gb-translation-path b { color: var(--route-accent); }
+@media screen and (max-width: 42em) {
+  .md-typeset #overview:has(+ p + .gb-translation-path) { margin-top: 1em; }
+  .md-typeset #overview:has(+ p + .gb-translation-path) + p { word-break: keep-all; }
+  .md-typeset ol.gb-translation-path > li { grid-template-columns: 1fr; row-gap: .3em; }
+  .md-typeset ol.gb-translation-path > li > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 .6em;
+    align-items: baseline;
+  }
+}
+@media print {
+  .md-typeset ol.gb-translation-path { --route-accent: #5b4220; }
+  .md-typeset ol.gb-translation-path > li { break-inside: avoid; }
+}

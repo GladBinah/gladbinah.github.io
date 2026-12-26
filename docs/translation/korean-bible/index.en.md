@@ -11,9 +11,9 @@ The current published edition is [Genesis 1:1–2:25 (Korean 0.2.2 / English 0.2
 
 ### Reading the edition number
 
-Genesis 0.2.2 is an earlier partial edition. For each complete Korean book, **0.9.0** marks the committee edition and **1.0.0** indicates that the human editor has personally reviewed every verse and confirmed the entire book. Each release requires separate approval.
+Genesis 0.2.2 is an earlier partial edition. For each complete Korean book, **0.9.0** marks the committee edition and **1.0.0** indicates that the human project director has personally reviewed every verse and issue and confirmed the entire book. Each release requires separate approval.
 
-[Committee roles](../principles.md#committee) · [Editions](../principles.md#versions) · [Reading Translation Notes](../principles.md#notes)
+[Roles and responsibility](../principles.md#overview) · [Translators’ priorities](../principles.md#committee) · [Editions](../principles.md#versions) · [Reading Translation Notes](../principles.md#notes)
 
 The Korean-language view presents the independent Korean translation and the English-language view presents the separately reviewed KJV Reading Edition.
 

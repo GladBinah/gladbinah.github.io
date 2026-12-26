@@ -1,6 +1,31 @@
 # Translation Principles
 
-What happens when two translators agree on a verb but disagree on a title? Our Korean translation treats those as separate questions. This guide explains who proposes a reading, who chooses the wording and when the human editor has reviewed every verse.
+## Who confirms the translation of each book? { #overview }
+
+Seven AI roles contribute to the translation and review of each Korean book. The complete committee edition is **0.9.0**. As project director, I take final responsibility for the text. I assign **1.0.0** only after personally reviewing every verse and issue and confirming the entire book.
+
+<ol class="gb-translation-path" role="list">
+  <li>
+    <div><strong>Translation committee</strong><span>5 AI translators</span></div>
+    <p>Hilkiah, Stephen, Miriam, Silas and Ruth each translate every verse of the book without seeing one another’s drafts. Each verse has five proposals, each with its own rationale.</p>
+  </li>
+  <li>
+    <div><strong>Ezra</strong><span>1 AI editor</span></div>
+    <p>Ezra compares the five drafts with existing translations, identifies where and why they differ and sets out the evidence for each reading, issue by issue.</p>
+  </li>
+  <li>
+    <div><strong>Joseph</strong><span>1 AI project lead</span></div>
+    <p>Joseph chooses the wording on my behalf, explains each decision and records the merits of alternatives. Once the team has checked and proofread the entire book, it becomes the <b>0.9.0 committee edition</b>.</p>
+  </li>
+  <li>
+    <div><strong>Project director</strong><span>1 human reviewer</span></div>
+    <p>I read every verse in context, weigh Joseph’s decisions against the alternatives on every issue and make any necessary corrections. Only when I confirm the whole book does it receive <b>version 1.0.0</b>.</p>
+  </li>
+</ol>
+
+**Why separate these roles?** When everyone starts with the same draft, a reading missed by the first translator can escape everyone’s attention. That is why the five translators work independently. Ezra records the differences before Joseph chooses the wording. Even if only one translator raised an objection, I can weigh that evidence against Joseph’s choice during my final review.
+
+**Review continues after 1.0.0.** While reading Scripture, writing commentary or considering a reader’s suggestion, I may revisit a particular verse. When stronger evidence warrants a change, I record the previous wording and the reason for the revision. The first revised edition is **1.0.1**. I approve publication separately for each book and edition.
 
 [0.9.0 and 1.0.0](#versions){ .md-button .md-button--primary }
 [The committee](#committee){ .md-button }
@@ -50,7 +75,7 @@ Boldface visually distinguishes expressions that the original or the KJV meaning
 
 ### Five independent readings { #committee }
 
-Hilkiah, Stephen, Miriam, Silas and Ruth are **AI roles** with distinct editorial priorities. Each translates the entire passage into Korean and records a reason for each verse before seeing anyone else's draft. They may share an underlying model and repeat the same mistake. Independence describes how we separate the first drafts. The strength of a reading depends on evidence from the text and context, regardless of how many roles agree.
+The five translators ask different questions of the same verse. For example, keeping the pronoun “he” may preserve a clue in the source while leading a listener to think of the wrong person in Korean. Each translator explains which clues guided the reading. Because the five roles may share an underlying AI model, they can repeat the same mistake. Even a unanimous reading needs support from the text and context.
 
 | Translator | What guides the reading |
 | --- | --- |
@@ -60,11 +85,13 @@ Hilkiah, Stephen, Miriam, Silas and Ruth are **AI roles** with distinct editoria
 | **Silas** · KJV syntax and context | Traces subjects, objects, tense and emphasis across verse boundaries. First explains the KJV reading, then identifies any reason in the original language or wider context to depart from it. |
 | **Ruth** · Narrative and reading aloud | Asks whether a listener can follow speakers, addressees and events on first hearing. Tries a pause or different phrasing before recommending a change. Predictions about listening remain hypotheses until tested with readers. |
 
-**Ezra**, the editor, separates issues that turn on different evidence and links recurring questions across verses. When further checks are needed, **Apollos** looks for the strongest original-language counterexample to a leading reading and **Joel** verifies editions, references and quotations. These are also AI roles. We identify which contributions are available and flag gaps in the evidence.
+**Ezra**, the AI editor, records distinct reasons even when two translators propose the same wording and links recurring questions across verses.
+
+Two additional AI roles help **only when a specific question needs further verification**. **Apollos** looks for the strongest original-language counterexample to a leading reading and **Joel** verifies editions, references and quotations. We identify which contributions are available and flag gaps in the evidence.
 
 ### How Joseph selects the wording { #decision }
 
-The five translators retain their respective priorities. **Joseph** is the AI role entrusted with preparing the committee text on behalf of the project editor. Joseph considers four questions in order.
+The five translators retain their respective priorities. **Joseph**, the AI project lead, considers four questions on my behalf when choosing the committee wording.
 
 1. **Meaning.** Which distinctions in the original grammar and vocabulary affect what the passage says?
 2. **Korean readers.** Will they hear the same nuance? Where an implicit relationship is clear from context, can a few more Korean words make it intelligible, and what warrants that addition?
@@ -79,16 +106,16 @@ A verb and a title in the same verse may call for separate decisions. Joseph may
 2. **Translate independently.** Each translator supplies a full translation and rationale for every verse without access to the other proposals, Joseph’s choices or existing Korean versions. Partial critiques are counted separately.
 3. **Compare by issue.** Ezra compares the independent drafts verse by verse with the original-language texts, the KJV and Korean comparison editions. Differences in agency, timing, vocabulary and textual readings are considered separately. Even a unanimous reading can warrant another look.
 4. **Prepare the committee text.** Joseph records the choices and alternatives. The team checks continuity across paragraphs and the book, omissions, duplicates, recurring names, study materials and links to the record. The first complete committee edition follows these checks.
-5. **Review every verse personally.** The human project editor reads each passage in context, considers the alternatives and evidence, makes any necessary corrections and confirms the whole book. A previously settled choice changes only when specific evidence outweighs the earlier rationale. If that rationale cannot be verified, the existing wording stands and objections are recorded.
+5. **Review every verse personally.** As project director, I read each passage in context, consider the alternatives and evidence, make any necessary corrections and confirm the whole book. A previously settled choice changes only when specific evidence outweighs the earlier rationale. If that rationale cannot be verified, the existing wording stands and objections are recorded.
 
 ### Editions and release approval { #versions }
 
 | Korean edition | Review completed | What readers should know |
 | --- | --- | --- |
 | **0.9.0 · Complete committee edition** | Five independent translations, textual comparisons, decisions by issue and review of the complete book. | Personal confirmation of every verse is still pending. Partial confirmation leaves the book at this stage. |
-| **1.0.0 · Editor-confirmed edition** | The human project editor has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
+| **1.0.0 · Director-confirmed edition** | The human project director has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
 
-**Release is a separate decision.** Both editions require the editor’s express approval for that book and edition before publication. Reissuing a revised text at the same stage increments the last number. For example, 0.9.1 revises the committee edition and 1.0.1 revises the confirmed edition. Edits before release remain in the working history. If previously confirmed wording changes, the affected verse returns for review.
+**Release is a separate decision.** Both editions require my express approval for that book and edition before publication. Reissuing a revised text at the same stage increments the last number. For example, 0.9.1 revises the committee edition and 1.0.1 revises the confirmed edition. Edits before release remain in the working history. If previously confirmed wording changes, the affected verse returns for review.
 
 The new system applies to **each Korean book separately**, covering the 39 Old Testament and 27 New Testament books. [Genesis 0.2.2](old-testament/genesis.md) retains its earlier section-based number and covers 1:1–2:25. Its decisions still stand for that passage. They do not establish the status of the entire book. The English KJV Reading Edition keeps its separate section-based numbering and revision history. English Genesis 0.2.0, the Korean text and the commentary each have their own review history.
 
@@ -102,7 +129,7 @@ First check the **edition and passage covered**. Select **Translation Notes** an
 | **위원 의견 / 위원 5인** · Proposals | The base draft (바탕안) is the starting point for comparison. A credit for an adopted expression (표현 채택) covers that phrase alone. |
 | **원문·역본** · Texts and editions | Compare the source wording and verse alignment with the readings of other Korean versions. Agreement provides context for evaluating the evidence. |
 | **구판 / 바뀐 절** · Previous edition and changes | Compare the original decision with the revised wording. Highlighting in a comparison marks changes. Bold divine names in the reading text indicate the underlying Hebrew name. |
-| **내 검토** · Personal review | The editor records confirmation, corrections and items to revisit. Private notes stay separate from the public explanation. |
+| **내 검토** · Personal review | The project director records confirmation, corrections and items to revisit. Private notes stay separate from the public explanation. |
 
 Public notes summarize the positions and their evidence, including minority readings, the choice and its cost, who made it and the applicable edition. Private annotations, unreleased drafts and full texts of other Korean translations stay outside the public record. A revision to a published passage records both wordings, the new evidence, the decision date, the edition and the publication history.
 

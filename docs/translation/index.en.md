@@ -33,11 +33,11 @@ Work on each testament will proceed gradually, with important textual questions 
 
 ## Process
 
-Five AI translators each prepare an independent Korean rendering. Ezra, the AI editor, groups differences by issue. Joseph weighs the source meaning, Korean nuance, context and the clues available to readers. A sentence may draw on several proposals. We record the reasons for each decision and the strongest alternative.
+Five AI translators each prepare an independent Korean rendering. Ezra, the AI editor, groups differences by issue. Joseph, the AI project lead, weighs the source meaning, Korean nuance, context and the clues available to readers. A sentence may draw on several proposals. We record the reasons for each decision and the strongest alternative.
 
-**0.9.0** marks a complete committee translation of one book. **1.0.0** follows the human project editor’s personal review of every verse and confirmation of the book. The editor authorizes publication separately for each edition. Earlier partial editions retain their original numbers. Review does not guarantee an error-free text.
+**0.9.0** marks a complete committee translation of one book. As the human project director, I assign **1.0.0** after personally reviewing every verse and issue and confirming the book. I can revise individual verses later as new evidence warrants. I approve publication separately for each book and edition. Earlier partial editions retain their original numbers. Review does not guarantee an error-free text.
 
-[Translation Principles](principles.md){ .md-button .md-button--primary }
+[Translation roles and principles](principles.md#overview){ .md-button .md-button--primary }
 [Reading the notes](principles.md#notes){ .md-button }
 
 ## Source text references
