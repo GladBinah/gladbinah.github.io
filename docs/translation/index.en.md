@@ -33,9 +33,9 @@ Work on each testament will proceed gradually, with important textual questions 
 
 ## Process
 
-Five AI translators each prepare an independent Korean rendering. Ezra, the AI editor, groups differences by issue. Joseph, the AI project lead, weighs the source meaning, Korean nuance, context and the clues available to readers. A sentence may draw on several proposals. We record the reasons for each decision and the strongest alternative.
+Hilkiah, Stephen and Silas draft independently. Timothy compares three Korean KJV translations. Ezra coordinates the exchange of objections and replies. Joseph prepares a provisional text, which Miriam and Ruth first read in Korean without the earlier arguments. Ezra integrates their suggestions and Joseph records his final choices and the strongest alternatives.
 
-**0.9.0** marks a complete committee translation of one book. As the human project director, I assign **1.0.0** after personally reviewing every verse and issue and confirming the book. I can revise individual verses later as new evidence warrants. I approve publication separately for each book and edition. Earlier partial editions retain their original numbers. Review does not guarantee an error-free text.
+Each Korean book has its own **complete edition**. Version **0.1.0** is the first complete committee translation. I assign **0.2.0** only after personally reviewing every verse and issue, making any necessary corrections and confirming the whole book. Partial editions use four numbers, with earlier numbers retained for reference. I approve publication separately for each book and version. Further revisions are possible. Review does not guarantee an error-free text.
 
 [Translation roles and principles](principles.md#overview){ .md-button .md-button--primary }
 [Reading the notes](principles.md#notes){ .md-button }

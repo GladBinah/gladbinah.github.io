@@ -19,19 +19,19 @@ Each Korean book has **ten AI roles and one human director**. The teams check on
   </li>
   <li>
     <div><strong>Korean editing</strong><span>2 AI roles</span></div>
-    <p>Miriam and Ruth independently read only the provisional text at first. Ezra integrates their suggestions and Joseph reviews the wording again. Once the whole book has been checked, it becomes the <b>0.9.0 complete committee edition</b>.</p>
+    <p>Miriam and Ruth independently read only the provisional text at first. Ezra integrates their suggestions and Joseph reviews the wording again. Once the whole book has been checked, it becomes the <b>first complete committee edition (0.1.0)</b>.</p>
   </li>
   <li>
     <div><strong>Personal review</strong><span>1 human director</span></div>
-    <p>I read every verse in context, review the issues and evidence, and revise the text where necessary. Only after I confirm the entire book does it become the <b>1.0.0 director-confirmed edition</b>.</p>
+    <p>I read every verse in context, review the issues and evidence, and revise the text where necessary. Only after I confirm the entire book does it become the <b>director-confirmed complete edition (0.2.0)</b>.</p>
   </li>
 </ol>
 
 **Why a committee?** I drew inspiration from [the collaboration behind the 1611 King James Bible](#kjv-committee). Exchanging objections and replies gives a reading proposed by a single member a fair hearing.
 
-**Review continues after 1.0.0.** While reading Scripture, writing commentary or considering a reader’s suggestion, I may revisit a particular verse. When stronger evidence warrants a change, I record the previous wording and the reason for the revision. The first revised edition is **1.0.1**. I approve publication separately for each book and edition.
+**Review continues after complete edition 0.2.0.** While reading Scripture, writing commentary or considering a reader’s suggestion, I may revisit a particular verse. When stronger evidence warrants a change, I record the previous wording and the reason for the revision. The first revised edition is **0.2.1**. I approve publication separately for each book and edition.
 
-[0.9.0 and 1.0.0](#versions){ .md-button .md-button--primary }
+[Partial and complete editions](#versions){ .md-button .md-button--primary }
 [Translators’ specialties](#committee){ .md-button }
 [How to read a note](#notes){ .md-button }
 
@@ -57,7 +57,7 @@ The Masoretic Text uses הָאָדָם with the definite article in Genesis 2:19
 
 On rereading the entire passage, we recognized a possible literary connection between the naming of the animals and the change in how the first human is designated. It is possible that the first human did not have a proper name until God named him, and that God gave him the name Adam only after he had named all the animals. Scripture does not explicitly record that act of naming or establish its timing, but the grammatical change in the Masoretic Text provides a clue that permits this interpretation. That clue is not visible in the KJV rendering. This judgment arose from independent examination of the original wording and narrative context, not from first applying an external commentary. We therefore adopted the direction of preserving the Masoretic grammatical distinction in our Korean translation so readers can discover this possibility for themselves.
 
-This case illustrates why the Masoretic Text may take precedence in order to preserve meaningful linguistic and literary features and interpretive possibilities, even when the KJV rendering is not necessarily erroneous. This decision is reflected in Korean Genesis 0.2.2. For the final wording, earlier versions and revision rationale, consult the [Genesis Translation Notes](old-testament/genesis.md#GEN-S02-T07) and the book's revision history.
+This case illustrates why the Masoretic Text may take precedence in order to preserve meaningful linguistic and literary features and interpretive possibilities, even when the KJV rendering is not necessarily erroneous. This decision is reflected in the Korean partial edition of Genesis (0.1.2.2, formerly 0.2.2). For the final wording, earlier versions and revision rationale, consult the [Genesis Translation Notes](old-testament/genesis.md#GEN-S02-T07) and the book's revision history.
 
 ## 2. Translation and presentation
 
@@ -125,14 +125,18 @@ A verb and a title in the same verse may call for separate decisions. Joseph may
 
 ### Editions and release approval { #versions }
 
+**A partial edition uses four numbers.** In **0.1.2.2**, the first two numbers identify the partial-edition series. The third gives the sequence number of the last content unit included, independently of chapter boundaries. The fourth counts revisions to that edition and starts at zero with each new unit. A complete book uses three numbers. Cite the book, edition type and version together.
+
 | Korean edition | Review completed | What readers should know |
 | --- | --- | --- |
-| **0.9.0 · Complete committee edition** | Three independent translations, comparison of Korean versions, cross-review, decisions by issue and Korean editing are complete. | Personal review of some verses does not yet confirm the whole book. |
-| **1.0.0 · Director-confirmed edition** | The human project director has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
+| **Genesis, partial edition 0.1.1.0** | The first content unit runs from 1:1 to 2:3. | Originally 0.1.0. The first unit already extends into chapter 2. |
+| **Genesis, partial edition 0.1.2.2** | The second unit, 2:4–25, brings the published text to 1:1–2:25. | Originally 0.2.2. The final 2 records two revisions after the second unit was added. |
+| **Complete edition 0.1.0 · Committee review** | Three independent translations, comparison of Korean versions, cross-review, decisions by issue and Korean editing are complete. | Personal review of some verses does not yet confirm the whole book. |
+| **Complete edition 0.2.0 · Director confirmation** | The human project director has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
 
-**Release is a separate decision.** Both editions require my express approval for that book and edition before publication. Reissuing a revised text at the same stage increments the last number. For example, 0.9.1 revises the committee edition and 1.0.1 revises the confirmed edition. Edits before release remain in the working history. If previously confirmed wording changes, the affected verse returns for review.
+**Revisions stay within their own edition.** The first revision issued during committee review is 0.1.1. Once I have reviewed every verse and every issue and confirmed the book, its complete edition moves directly from 0.1.0 or a later 0.1 revision to 0.2.0. Its first subsequent revision is 0.2.1. I review any changed verse again. Working edits stay in the internal history.
 
-The new system applies to **each Korean book separately**, covering the 39 Old Testament and 27 New Testament books. [Genesis 0.2.2](old-testament/genesis.md) retains its earlier section-based number and covers 1:1–2:25. Its decisions still stand for that passage. They do not establish the status of the entire book. The English KJV Reading Edition keeps its separate section-based numbering and revision history. English Genesis 0.2.0, the Korean text and the commentary each have their own review history.
+**Publication requires separate approval for each book and version.** This system applies to the Korean editions of the 39 Old Testament and 27 New Testament books. For the [Genesis partial edition](old-testament/genesis.md), the earlier sequence 0.2.0 → 0.2.1 → 0.2.2 corresponds to 0.1.2.0 → 0.1.2.1 → 0.1.2.2. This relabeling preserves the text, notes and earlier citations. The English KJV Reading Edition of Genesis (0.2.0) and the commentary retain separate numbering and revision histories.
 
 ## 5. Reading the notes and the review desk { #notes }
 

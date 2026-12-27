@@ -9,8 +9,14 @@
     "ko": "창세기",
     "en": "Genesis"
   },
+  "korean_edition": {
+    "kind": "partial",
+    "content_unit": 2,
+    "revision": 2,
+    "previous_number": "0.2.2"
+  },
   "version": {
-    "ko": "0.2.2",
+    "ko": "0.1.2.2",
     "en": "0.2.0"
   },
   "coverage": "1:1–2:25",

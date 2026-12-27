@@ -1,7 +1,7 @@
 # 창세기
 
-<section class="scripture-reader" data-section="genesis/GEN-020" data-lang="ko">
-<p class="sr-meta">한국어 번역 0.2.2 · 영어 편집본 0.2.0 · 공개 2026-11-24</p>
+<section class="scripture-reader" data-ko-edition="partial" data-section="genesis/GEN-020" data-lang="ko">
+<p class="sr-meta">한국어 부분판 0.1.2.2 (종전 0.2.2) · 영어 편집본 0.2.0 · 공개 2026-11-24</p>
 <article class="sr-reading" lang="ko">
 <h2 class="sr-reading-section" id="GEN-S01">1:1–2:3 — 천지 창조와 일곱째 날</h2>
 <p class="sr-paragraph"><strong class="sr-verse-number">1:1</strong> 태초에 하나님께서 하늘들과 땅을 창조하셨다. <strong class="sr-verse-number">2</strong> 땅은 혼돈하고 공허하였으며, 어둠은 심연의 표면 위에 있었다. 하나님의 영은 물들의 표면 위를 거닐고 계셨다. <strong class="sr-verse-number">3</strong> 하나님께서 말씀하셨다. “빛이 있으라.” 그러자 빛이 있었다. <strong class="sr-verse-number">4</strong> 하나님께서 그 빛을 보시니, 그것이 좋았더라. 그리고 하나님께서 빛을 어둠으로부터 나누셨다. <strong class="sr-verse-number">5</strong> 하나님께서 빛을 낮이라 부르시고 어둠을 밤이라 부르셨다. 저녁이 되고 아침이 되니, 첫째 날이었더라.</p>
