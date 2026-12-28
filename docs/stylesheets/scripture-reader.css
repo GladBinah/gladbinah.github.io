@@ -55,3 +55,4 @@
 .scripture-reader .sr-prior{border-top:1px solid var(--sr-border);font-size:.95em;margin:1rem 0 0}
 .scripture-reader details.sr-prior>summary{cursor:pointer;color:var(--sr-muted);font-weight:500;padding:.45em 0}
 .scripture-reader :is(.sr-related,.sr-notes-intro) a{text-decoration:underline;text-underline-offset:.2em}
+.scripture-reader :is(.sr-outline-mobile,.sr-note,.sr-prior,.sr-detail,.sr-technical)>summary{box-sizing:border-box;max-width:100%;margin:0!important;padding-inline-end:2rem;overflow-wrap:anywhere}
