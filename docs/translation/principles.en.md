@@ -57,7 +57,7 @@ The Masoretic Text uses הָאָדָם with the definite article in Genesis 2:19
 
 On rereading the entire passage, we recognized a possible literary connection between the naming of the animals and the change in how the first human is designated. It is possible that the first human did not have a proper name until God named him, and that God gave him the name Adam only after he had named all the animals. Scripture does not explicitly record that act of naming or establish its timing, but the grammatical change in the Masoretic Text provides a clue that permits this interpretation. That clue is not visible in the KJV rendering. This judgment arose from independent examination of the original wording and narrative context, not from first applying an external commentary. We therefore adopted the direction of preserving the Masoretic grammatical distinction in our Korean translation so readers can discover this possibility for themselves.
 
-This case illustrates why the Masoretic Text may take precedence in order to preserve meaningful linguistic and literary features and interpretive possibilities, even when the KJV rendering is not necessarily erroneous. This decision is reflected in the Korean partial edition of Genesis (0.1.2.2, formerly 0.2.2). For the final wording, earlier versions and revision rationale, consult the [Genesis Translation Notes](old-testament/genesis.md#GEN-S02-T07) and the book's revision history.
+This case illustrates why the Masoretic Text may take precedence in order to preserve meaningful linguistic and literary features and interpretive possibilities, even when the KJV rendering is not necessarily erroneous. This decision took effect in Korean Genesis partial edition 0.1.2.2 and remains in 0.1.2.3. For the final wording, earlier versions and revision rationale, consult the [Genesis Translation Notes](old-testament/genesis.md#GEN-S02-T07) and the book's revision history.
 
 ## 2. Translation and presentation
 
@@ -130,14 +130,16 @@ A verb and a title in the same verse may call for separate decisions. Joseph may
 | Korean edition | Review completed | What readers should know |
 | --- | --- | --- |
 | **Genesis, partial edition 0.1.1.0** | The first content unit runs from 1:1 to 2:3. | Originally 0.1.0. The first unit already extends into chapter 2. |
-| **Genesis, partial edition 0.1.2.2** | The second unit, 2:4–25, brings the published text to 1:1–2:25. | Originally 0.2.2. The final 2 records two revisions after the second unit was added. |
+| **Genesis, partial edition 0.1.2.0** | Added the second unit, 2:4–25. | Formerly 0.2.0. The two units cover 1:1–2:25. |
+| **Genesis, partial edition 0.1.2.1** | Revised seven verses in the second unit. | Formerly 0.2.1. The name Adam first appeared in 2:19. |
+| **Genesis, partial edition 0.1.2.2** | Revised five verses in the second unit. | Formerly 0.2.2. The first use of Adam returned to the second sentence of 2:20. |
 | **Genesis, partial edition 0.1.2.3** | The same two content units, 1:1–2:25. | The third revision changes 1:16, 2:3 and 2:10. The 45 Korean notes explain the choices and alternatives. |
 | **Complete edition 0.1.0 · Committee review** | Three independent translations, comparison of Korean versions, cross-review, decisions by issue and Korean editing are complete. | Personal review of some verses does not yet confirm the whole book. |
 | **Complete edition 0.2.0 · Director confirmation** | The human project director has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
 
 **Revisions stay within their own edition.** The first revision issued during committee review is 0.1.1. Once I have reviewed every verse and every issue and confirmed the book, its complete edition moves directly from 0.1.0 or a later 0.1 revision to 0.2.0. Its first subsequent revision is 0.2.1. I review any changed verse again. Working edits stay in the internal history.
 
-**Publication requires separate approval for each book and version.** This system applies to the Korean editions of the 39 Old Testament and 27 New Testament books. For the [Genesis partial edition](old-testament/genesis.md), the earlier sequence 0.2.0 → 0.2.1 → 0.2.2 corresponds to 0.1.2.0 → 0.1.2.1 → 0.1.2.2. This relabeling preserves the text, notes and earlier citations. The English KJV Reading Edition of Genesis (0.2.0) and the commentary retain separate numbering and revision histories.
+**Publication requires separate approval for each book and version.** This system applies to the Korean editions of the 39 Old Testament and 27 New Testament books. See the [Genesis edition history](old-testament/genesis.md#GEN-editions) for dates, former numbers and changes in wording. Updating the labels does not change the text. The English KJV Reading Edition and the commentary have separate numbering and revision histories.
 
 ## 5. Reading the notes and the review desk { #notes }
 

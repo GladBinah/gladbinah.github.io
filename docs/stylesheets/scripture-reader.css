@@ -56,3 +56,20 @@
 .scripture-reader details.sr-prior>summary{cursor:pointer;color:var(--sr-muted);font-weight:500;padding:.45em 0}
 .scripture-reader :is(.sr-related,.sr-notes-intro) a{text-decoration:underline;text-underline-offset:.2em}
 .scripture-reader :is(.sr-outline-mobile,.sr-note,.sr-prior,.sr-detail,.sr-technical)>summary{box-sizing:border-box;max-width:100%;margin:0!important;padding-inline-end:2rem;overflow-wrap:anywhere}
+.scripture-reader .sr-edition-link,.scripture-reader .sr-edition-source a,.scripture-reader .sr-decisions-link{display:inline-block;text-decoration:underline;text-underline-offset:.18em;font-size:.88em;margin-top:.3rem}
+.scripture-reader .sr-editions,.scripture-reader .sr-prior,.scripture-reader #GEN-decisions{scroll-margin-block-start:8rem}
+.scripture-reader .sr-edition-panel{padding:0 1rem .8rem;line-height:1.7}
+.scripture-reader .sr-edition-panel p{margin:.3rem 0}
+.scripture-reader .sr-edition-panel .sr-edition-intro{margin:.4rem 0 .8rem}
+.scripture-reader .sr-edition{padding:.7rem 0;border-top:1px solid var(--sr-border)}
+.scripture-reader :is(.sr-edition-id,.sr-edition-source){display:flex;align-items:baseline;flex-wrap:wrap;gap:.2em .8em}
+.scripture-reader .sr-edition-id strong{font-size:1.17em;font-variant-numeric:tabular-nums}
+.scripture-reader :is(.sr-edition-date,.sr-former,.sr-edition-source){font-size:.9em;color:var(--sr-muted)}
+.scripture-reader .sr-current{font-weight:650;padding:.03em .6em;border:1px solid var(--sr-accent);border-radius:2em;font-size:.82em}
+.scripture-reader details.sr-deltas{margin:.4rem 0 0!important;border:none;box-shadow:none;padding:0;background:var(--sr-panel);font-size:inherit}
+.scripture-reader details.sr-deltas>summary{margin:0!important;max-width:100%;padding:.35rem 2rem .35rem .6rem}
+.scripture-reader .sr-pair{border-top:1px solid var(--sr-border);padding:.45rem .6rem}
+.scripture-reader .sr-edition-line{display:flex;align-items:baseline;gap:.15rem .65rem;flex-wrap:wrap;margin:.45rem 0}
+.scripture-reader .sr-edition-line span{font-size:.9em;font-variant-numeric:tabular-nums;color:var(--sr-muted)}
+.scripture-reader .sr-edition-verse{flex:1 1 13rem;margin:0!important;line-height:1.8}
+.scripture-reader .sr-edition-verse strong{font-weight:750;text-decoration:underline;text-underline-offset:.15em;text-decoration-color:var(--sr-accent)}

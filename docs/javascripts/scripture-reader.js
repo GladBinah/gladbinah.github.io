@@ -92,6 +92,59 @@ function renderOutline(){
  }
  updateOutlinePosition();scheduleOutlinePosition();
 }
+
+const editions=data.korean_edition_history||[];
+const editionLink=editions.length?append(head,"a","sr-edition-link"):null;
+const editionBox=editions.length?append(notesView,"details","sr-note sr-editions"):null;
+if(editionBox){
+ editionLink.href="#GEN-editions";
+ editionBox.id="GEN-editions";
+}
+let renderedEditionLanguage;
+function renderEditions(){
+ if(!editionBox||renderedEditionLanguage===lang)return;
+ renderedEditionLanguage=lang;
+ editionLink.textContent=tr("판본 이력 · 이전 번호 대조","Edition history and former numbers");
+ editionBox.replaceChildren();
+ append(editionBox,"summary","",tr("창세기 한국어 부분판 이력","Genesis · Korean partial editions"));
+ const panel=append(editionBox,"div","sr-edition-panel");
+ append(panel,"p","sr-edition-intro",tr(
+ "첫 두 자리는 부분판 계열, 셋째 자리는 마지막으로 수록한 내용 단위의 순번, 넷째 자리는 그 범위에서 고친 횟수입니다. 이전 인용을 찾을 때는 ‘종전’ 번호를 보세요. 영어판과 완역판은 따로 셉니다.",
+ "In a partial edition, the third number identifies the last content unit included. The fourth counts revisions within that scope. Former numbers help locate older citations. English and complete editions use separate numbering."));
+ for(const [index,item] of editions.entries()){
+  const section=append(panel,"section","sr-edition");
+  const top=append(section,"div","sr-edition-id");
+  append(top,"strong","",item.edition);
+  if(item.edition===data.version.ko)append(top,"span","sr-current",tr("현행","Current"));
+  if(item.prior)append(top,"span","sr-former",tr("종전 ","Formerly ")+item.prior);
+  append(section,"div","sr-edition-date",item.date+" · "+item.coverage+" · "+item.verses+tr("절"," verses"));
+  append(section,"p","",item.summary[lang]);
+  if(item.changes.length){
+   const deltas=append(section,"details","sr-deltas");
+   append(deltas,"summary","",tr("바뀐 "+item.changes.length+"절 비교","Compare "+item.changes.length+" changed verses"));
+   for(const change of item.changes){
+    const pair=append(deltas,"div","sr-pair");
+    const href=append(pair,"a","",change.ref+tr(" 번역 근거 →"," Translation note →"));
+    href.href="#"+change.note;
+    for(const which of ["before","after"]){
+     const line=append(pair,"div","sr-edition-line");
+     append(line,"span","",which==="before"?editions[index-1].edition:item.edition);
+     const text=append(line,"p","sr-edition-verse");text.lang="ko";
+     change[which].split(" ").forEach((word,pos)=>{
+      if(pos)text.append(" ");
+      if(change.emphasis[which].includes(pos))append(text,"strong","",word);
+      else text.append(word);
+     });
+    }
+   }
+  }
+  const source=append(section,"div","sr-edition-source");
+  append(source,"span","",tr("영어 편집본 ","KJV edition ")+item.en);
+  link(source,"https://github.com/GladBinah/gladbinah.github.io/commit/"+item.sha,tr("당시 공개 기록 ↗","Original record ↗"));
+ }
+ const decisions=append(panel,"a","sr-decisions-link",tr("절별 결정과 수정 이력 읽기 →","Read the detailed decision history →"));
+ decisions.href="#GEN-decisions";
+}
 const noteHead=append(notesView,"h3","sr-subheading"),notesGuide=append(notesView,"p","sr-meta"),noteBar=append(notesView,"div","sr-notes-toolbar"),search=append(noteBar,"input","sr-search");
 if(data.notes_intro_html){
  const intro=node("div","sr-notes-intro");
@@ -105,6 +158,7 @@ const noteSectionTitles=[];
 for(const n of data.notes){const group=(data.sections||[]).find(s=>n.id.startsWith(s.id+"-"));if(group&&group.id!==noteSection){noteSection=group.id;const h=append(noteList,"h3","sr-note-section",group.coverage+" — "+group.title[lang]);h.id=group.id+"-notes";h.tabIndex=-1;noteSectionTitles.push([h,group]);}const d=append(noteList,"details","sr-note");d.id=n.id;d.dataset.refs=(n.refs||[]).join(" ");d.dataset.search=(n.title+" "+n.body_html.replace(/<[^>]+>/g," ")).toLowerCase();const s=append(d,"summary","",n.title);const body=append(d,"div","sr-note-body");body.lang="ko";body.innerHTML=n.body_html}
 const extra=append(notesView,"div","sr-notes-extra");
 const extraPanels=[["대조 출처","Comparison sources",data.notes_sources_html],["나머지 절의 대조 및 공통 원칙","Other comparisons and shared principles",data.notes_general_html],["결정 및 수정 이력","Decision and revision history",data.notes_history_html]].map(([k,e,h])=>{const d=append(extra,"details","sr-note");const s=append(d,"summary","",k);const b=append(d,"div","sr-note-body");b.lang="ko";b.innerHTML=h;return [s,k,e]});
+if(editionBox)extraPanels[2][0].parentElement.id="GEN-decisions";
 const footer=append(root,"footer","sr-footer");
 const dlg=append(root,"dialog","sr-dialog");dlg.setAttribute("aria-labelledby","sr-dialog-title-"+data.section_id);const dt=append(dlg,"div","sr-dialog-top");const dl=append(dt,"span","sr-meta");const close=btn(dt,"×",()=>dlg.close(),"sr-close");close.setAttribute("aria-label","Close");
 const title=append(dlg,"h3","sr-dialog-title");title.id="sr-dialog-title-"+data.section_id;
@@ -133,7 +187,7 @@ for(const a of links){const s=a.click_spans[lang];if(s.start<last||raw.slice(s.s
 appendRange(v,raw,last,raw.length,spans);
 }}
 }
-function refresh(){if(pageTitle)pageTitle.textContent=data.book[lang];if(standaloneTitle)standaloneTitle.textContent=data.book[lang];const koKind=data.korean_edition?.kind||root.dataset.koEdition;const koEdition=koKind==="partial"?tr("한국어 부분판","Korean partial edition"):koKind==="complete"?tr("한국어 완역판","Korean complete edition"):tr("한국어 번역","Korean translation");const former=data.korean_edition?.previous_number;const koNumber=data.version.ko+(former?tr(" (종전 "+former+")"," (formerly "+former+")"):"");meta.textContent=tr(`${koEdition} ${koNumber} · 영어 편집본 ${data.version.en}`,`${koEdition} ${koNumber} · KJV Reading Edition ${data.version.en}`)+(data.preview?tr(" · 출판 전 검토용"," · private publication preview"):data.publication_date?(data.revisions?tr(" · 한국어 개정 "," · Korean revision "):tr(" · 공개 "," · Published "))+data.publication_date:"");lg.setAttribute("aria-label",tr("읽기 언어","Reading language"));vg.setAttribute("aria-label",tr("자료 선택","Content view"));mg.setAttribute("aria-label",tr("읽기 방식","Reading mode"));koBtn.textContent=tr("한국어","Korean");enBtn.textContent=tr("영어","English");readBtn.textContent=tr("성경 본문","Scripture");notesBtn.textContent=tr("번역 기록","Translation Notes");plainBtn.textContent=tr("일반 읽기","Reading");studyBtn.textContent=tr("원어 학습","Original-language study");pressed(koBtn,lang==="ko");pressed(enBtn,lang==="en");pressed(readBtn,view==="reading");pressed(notesBtn,view==="notes");pressed(plainBtn,mode==="plain");pressed(studyBtn,mode==="study");controls.hidden=view!=="reading";reading.hidden=view!=="reading";notesView.hidden=view!=="notes";tip.hidden=view!=="reading"||mode!=="study";tip.textContent=tr("밑줄 친 핵심 어휘나 어구를 클릭하여 실제 히브리어와 사전 설명을 확인할 수 있습니다.","Select an underlined key word or phrase to explore its Hebrew text form and dictionary entries.");notesGuide.replaceChildren();link(notesGuide,lang==="ko"?"https://gladbinah.github.io/translation/principles/#notes":"https://gladbinah.github.io/en/translation/principles/#notes",tr("번역 준칙 · 위원별 역할과 번역 기록 읽는 법","Translation principles · committee roles and how to read the notes"));noteHead.textContent=tr("구절별 Translation Notes","Translation Notes (Korean)");search.placeholder=tr("구절·번역어·논점 검색","Search Korean translation notes");search.setAttribute("aria-label",search.placeholder);expand.textContent=tr("모두 펼치기","Expand all");collapse.textContent=tr("모두 접기","Collapse all");extraPanels.forEach(([s,k,e])=>s.textContent=lang==="ko"?k:e);filterNotes();footer.replaceChildren();
+function refresh(){renderEditions();if(pageTitle)pageTitle.textContent=data.book[lang];if(standaloneTitle)standaloneTitle.textContent=data.book[lang];const koKind=data.korean_edition?.kind||root.dataset.koEdition;const koEdition=koKind==="partial"?tr("한국어 부분판","Korean partial edition"):koKind==="complete"?tr("한국어 완역판","Korean complete edition"):tr("한국어 번역","Korean translation");const former=data.korean_edition?.previous_number;const koNumber=data.version.ko+(former?tr(" (종전 "+former+")"," (formerly "+former+")"):"");meta.textContent=tr(`${koEdition} ${koNumber} · 영어 편집본 ${data.version.en}`,`${koEdition} ${koNumber} · KJV Reading Edition ${data.version.en}`)+(data.preview?tr(" · 출판 전 검토용"," · private publication preview"):data.publication_date?(data.revisions?tr(" · 한국어 개정 "," · Korean revision "):tr(" · 공개 "," · Published "))+data.publication_date:"");lg.setAttribute("aria-label",tr("읽기 언어","Reading language"));vg.setAttribute("aria-label",tr("자료 선택","Content view"));mg.setAttribute("aria-label",tr("읽기 방식","Reading mode"));koBtn.textContent=tr("한국어","Korean");enBtn.textContent=tr("영어","English");readBtn.textContent=tr("성경 본문","Scripture");notesBtn.textContent=tr("번역 기록","Translation Notes");plainBtn.textContent=tr("일반 읽기","Reading");studyBtn.textContent=tr("원어 학습","Original-language study");pressed(koBtn,lang==="ko");pressed(enBtn,lang==="en");pressed(readBtn,view==="reading");pressed(notesBtn,view==="notes");pressed(plainBtn,mode==="plain");pressed(studyBtn,mode==="study");controls.hidden=view!=="reading";reading.hidden=view!=="reading";notesView.hidden=view!=="notes";tip.hidden=view!=="reading"||mode!=="study";tip.textContent=tr("밑줄 친 핵심 어휘나 어구를 클릭하여 실제 히브리어와 사전 설명을 확인할 수 있습니다.","Select an underlined key word or phrase to explore its Hebrew text form and dictionary entries.");notesGuide.replaceChildren();link(notesGuide,lang==="ko"?"https://gladbinah.github.io/translation/principles/#notes":"https://gladbinah.github.io/en/translation/principles/#notes",tr("번역 준칙 · 위원별 역할과 번역 기록 읽는 법","Translation principles · committee roles and how to read the notes"));noteHead.textContent=tr("구절별 Translation Notes","Translation Notes (Korean)");search.placeholder=tr("구절·번역어·논점 검색","Search Korean translation notes");search.setAttribute("aria-label",search.placeholder);expand.textContent=tr("모두 펼치기","Expand all");collapse.textContent=tr("모두 접기","Collapse all");extraPanels.forEach(([s,k,e])=>s.textContent=lang==="ko"?k:e);filterNotes();footer.replaceChildren();
 const copyrightLine=append(footer,"p","sr-footer-license");
 append(copyrightLine,"span","",tr("한국어 번역 © GladBinah · ","Korean translation © GladBinah · "));
 link(copyrightLine,"https://creativecommons.org/licenses/by-nc-sa/4.0/","CC BY-NC-SA 4.0");
@@ -147,7 +201,7 @@ const conventionLine=append(footer,"p","sr-footer-conventions");append(conventio
 renderReading();renderOutline();}
 function setLang(l){if(dlg.open)dlg.close();lang=l;refresh()}
 function setMode(m){mode=m;view="reading";refresh()}
-function showReading(){view="reading";if(/^#GEN-S\d+-(?:T\d+|notes)$/.test(location.hash))history.replaceState(null,"",location.pathname+location.search);refresh()}
+function showReading(){view="reading";if(/^#GEN-(?:editions|decisions|S\d+-(?:T\d+(?:-detail)?|notes))$/.test(location.hash))history.replaceState(null,"",location.pathname+location.search);refresh()}
 function showNotes(id){view="notes";if(!id&&sections.some(s=>location.hash==="#"+s.id))history.replaceState(null,"",location.pathname+location.search);refresh();if(id){search.value="";filterNotes();const d=document.getElementById(id);if(d&&root.contains(d)){d.open=true;d.scrollIntoView({block:"start"});d.querySelector("summary").focus({preventScroll:true});if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);scheduleOutlinePosition()}}}
 const label=(p,k,e)=>append(p,"div","sr-label",tr(k,e));
 const field=(p,k,e,value,he=false)=>{const f=append(p,"div","sr-field");label(f,k,e);if(he)heb(f,value);else append(f,"div","sr-field-value",value??"—");return f};
@@ -189,7 +243,21 @@ if(context.translation_note_id){btn(note,tr("상세 Translation Notes →","Tran
 const disclaimer=append(content,"div","sr-disclaimer");append(disclaimer,"p","",tr("한국어 사전 설명: ChatGPT 번역 및 원자료 대조. 개별 인간 검수는 필수 절차가 아닙니다. BDB 전자 자료의 수록 범위는 항목마다 다릅니다.","Korean dictionary explanations are translated and source-checked by ChatGPT without mandatory individual human review. BDB digital coverage varies by entry."));append(disclaimer,"span","",data.attribution+" · ");link(disclaimer,data.license_url,"CC BY 4.0");dlg.showModal();dlg.scrollTop=0;close.focus();
 }
 refresh();
-const route=()=>{const id=location.hash.slice(1);if(data.notes.some(n=>n.id===id)){showNotes(id);return;}
+const route=()=>{const id=location.hash.slice(1);
+ if(editionBox&&(id==="GEN-editions"||id==="GEN-decisions")){showNotes(id);return;}
+ if(id.endsWith("-detail")&&data.notes.some(n=>n.id+"-detail"===id)){
+  const noteId=id.slice(0,-7);
+  showNotes(noteId);
+  const prior=document.getElementById(noteId)?.querySelector(".sr-prior");
+  if(prior){
+   prior.open=true;
+   history.replaceState(null,"","#"+id);
+   prior.querySelector("summary").focus({preventScroll:true});
+   prior.scrollIntoView({block:"start"});
+  }
+  return;
+ }
+ if(data.notes.some(n=>n.id===id)){showNotes(id);return;}
  const verseMatch=/^sr-(ko|en)-(\d+)-(\d+)(-study)?$/.exec(id);
  if(verseMatch){const [,targetLang,c,v,study]=verseMatch;const ref=c+":"+v;if(typeof data.verses?.[targetLang]?.[ref]!=="string")return;
   lang=targetLang;view="reading";mode=study?"study":"plain";refresh();
@@ -202,6 +270,6 @@ window.addEventListener("hashchange",route);route();
 (function bootstrap(){
 const current=document.currentScript;
 const urlBase=current?.src?new URL("../assets/scripture/",current.src):null;
-function init(){for(const root of document.querySelectorAll(".scripture-reader[data-section]")){if(root.dataset.ready==="true"||root.dataset.loading==="true")continue;root.dataset.loading="true";const inline=root.querySelector('script[type="application/json"]');const lang=root.dataset.lang||"ko";if(inline){try{mountScriptureReader(root,JSON.parse(inline.textContent),lang)}catch(e){console.error(e);root.dataset.loading="false"}}else if(urlBase){const path=root.dataset.section;if(!/^[a-z0-9-]+\/[A-Z0-9-]+$/.test(path))continue;const url=new URL(path+".json",urlBase);if(root.dataset.revision)url.searchParams.set("v",root.dataset.revision);fetch(url).then(r=>{if(!r.ok)throw Error("Reader data unavailable");return r.json()}).then(d=>mountScriptureReader(root,d,lang)).catch(e=>{console.error(e);root.dataset.loading="false";const msg=document.createElement("p");msg.textContent=lang==="ko"?"원어 학습 데이터를 불러오지 못했습니다. 성경 본문은 아래에서 읽을 수 있습니다.":"Study data could not be loaded. The Scripture text remains available below.";root.prepend(msg)})}}}
+function init(){for(const root of document.querySelectorAll(".scripture-reader[data-section]")){if(root.dataset.ready==="true"||root.dataset.loading==="true")continue;root.dataset.loading="true";const inline=root.querySelector('script[type="application/json"]');const lang=root.dataset.lang||"ko";if(inline){try{mountScriptureReader(root,JSON.parse(inline.textContent),lang)}catch(e){console.error(e);root.dataset.loading="false"}}else if(urlBase){const path=root.dataset.section;if(!/^[a-z0-9-]+\/[A-Z0-9-]+$/.test(path))continue;const url=new URL(path+".json",urlBase);if(root.dataset.revision)url.searchParams.set("v",root.dataset.revision);if(root.dataset.history)url.searchParams.set("history",root.dataset.history);fetch(url).then(r=>{if(!r.ok)throw Error("Reader data unavailable");return r.json()}).then(d=>mountScriptureReader(root,d,lang)).catch(e=>{console.error(e);root.dataset.loading="false";const msg=document.createElement("p");msg.textContent=lang==="ko"?"원어 학습 데이터를 불러오지 못했습니다. 성경 본문은 아래에서 읽을 수 있습니다.":"Study data could not be loaded. The Scripture text remains available below.";root.prepend(msg)})}}}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();

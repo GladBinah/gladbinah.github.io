@@ -1,6 +1,6 @@
 # Genesis
 
-<section class="scripture-reader" data-ko-edition="partial" data-revision="0.1.2.3" data-section="genesis/GEN-020" data-lang="en">
+<section class="scripture-reader" data-ko-edition="partial" data-revision="0.1.2.3" data-history="1" data-section="genesis/GEN-020" data-lang="en">
 <p class="sr-meta">Korean partial edition 0.1.2.3 · English KJV Reading Edition 0.2.0 · Korean revision 2026-12-28</p>
 <article class="sr-reading" lang="en">
 <h2 class="sr-reading-section" id="GEN-S01">1:1–2:3 — Creation and the Seventh Day</h2>

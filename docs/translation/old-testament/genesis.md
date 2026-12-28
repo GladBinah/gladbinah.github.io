@@ -1,6 +1,6 @@
 # 창세기
 
-<section class="scripture-reader" data-ko-edition="partial" data-revision="0.1.2.3" data-section="genesis/GEN-020" data-lang="ko">
+<section class="scripture-reader" data-ko-edition="partial" data-revision="0.1.2.3" data-history="1" data-section="genesis/GEN-020" data-lang="ko">
 <p class="sr-meta">한국어 부분판 0.1.2.3 · 영어 편집본 0.2.0 · 한국어 개정 2026-12-28</p>
 <article class="sr-reading" lang="ko">
 <h2 class="sr-reading-section" id="GEN-S01">1:1–2:3 — 천지 창조와 일곱째 날</h2>
