@@ -125,12 +125,13 @@ A verb and a title in the same verse may call for separate decisions. Joseph may
 
 ### Editions and release approval { #versions }
 
-**A partial edition uses four numbers.** In **0.1.2.2**, the first two numbers identify the partial-edition series. The third gives the sequence number of the last content unit included, independently of chapter boundaries. The fourth counts revisions to that edition and starts at zero with each new unit. A complete book uses three numbers. Cite the book, edition type and version together.
+**A partial edition uses four numbers.** In **0.1.2.3**, the first two numbers identify the partial-edition series. The third gives the sequence number of the last content unit included, independently of chapter boundaries. The fourth counts revisions to that edition and starts at zero with each new unit. A complete book uses three numbers. Cite the book, edition type and version together.
 
 | Korean edition | Review completed | What readers should know |
 | --- | --- | --- |
 | **Genesis, partial edition 0.1.1.0** | The first content unit runs from 1:1 to 2:3. | Originally 0.1.0. The first unit already extends into chapter 2. |
 | **Genesis, partial edition 0.1.2.2** | The second unit, 2:4–25, brings the published text to 1:1–2:25. | Originally 0.2.2. The final 2 records two revisions after the second unit was added. |
+| **Genesis, partial edition 0.1.2.3** | The same two content units, 1:1–2:25. | The third revision changes 1:16, 2:3 and 2:10. The 45 Korean notes explain the choices and alternatives. |
 | **Complete edition 0.1.0 · Committee review** | Three independent translations, comparison of Korean versions, cross-review, decisions by issue and Korean editing are complete. | Personal review of some verses does not yet confirm the whole book. |
 | **Complete edition 0.2.0 · Director confirmation** | The human project director has personally reviewed every verse and issue, made any necessary corrections and confirmed the book as a whole. | Stronger evidence can lead to later, documented revisions. |
 

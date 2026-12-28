@@ -7,11 +7,13 @@ This section lists the books and passages approved for publication, together wit
 
 ## Current Status
 
-The current published edition is [Genesis 1:1–2:25 (Korean partial edition 0.1.2.2, formerly 0.2.2 / English 0.2.0)](../old-testament/genesis.md). It includes the independent Korean translation, English KJV Reading Edition, original-language study resources, and Translation Notes. No New Testament text has been published.
+The current published edition is [Genesis 1:1–2:25 (Korean partial edition 0.1.2.3 / English 0.2.0)](../old-testament/genesis.md). It includes the independent Korean translation, English KJV Reading Edition, original-language study resources, and Translation Notes. No New Testament text has been published.
+
+The three revised passages are [1:16](../old-testament/genesis.md#GEN-S01-T24), [2:3](../old-testament/genesis.md#GEN-S01-T25) and [2:10](../old-testament/genesis.md#GEN-S02-T20). Each link opens a Korean note comparing the two readings and explaining the change.
 
 ### Reading the edition number
 
-**Genesis, partial edition 0.1.2.2** covers the first two content units. The third number identifies the last unit included, independently of chapters. The fourth counts revisions to that particular edition. Each **complete edition** starts a separate sequence. Version **0.1.0** marks the committee’s first complete translation of a book. Version **0.2.0** follows my personal review of every verse and issue and my confirmation of the entire book. Please cite the book, edition type and version together. Each release requires separate approval.
+**Genesis, partial edition 0.1.2.3** is the third revision covering the first two content units. The third number identifies the last unit included, independently of chapters. The fourth counts revisions to that particular edition. Each **complete edition** starts a separate sequence. Version **0.1.0** marks the committee’s first complete translation of a book. Version **0.2.0** follows my personal review of every verse and issue and my confirmation of the entire book. Please cite the book, edition type and version together. Each release requires separate approval.
 
 [Roles and responsibility](../principles.md#overview) · [Translators’ priorities](../principles.md#committee) · [Editions](../principles.md#versions) · [Reading Translation Notes](../principles.md#notes)
 
